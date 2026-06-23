@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support – iBecome</title>
+  <link rel="icon" href="https://files.manuscdn.com/user_upload_by_module/session_file/310519663112139213/yGtvtUrBsSCeCYrj.png" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .faq-item { border-bottom: 1px solid var(--border); padding: 20px 0; cursor: pointer; }
+    .faq-question { font-size: 16px; font-weight: 600; color: var(--text); display: flex; justify-content: space-between; align-items: center; }
+    .faq-answer { font-size: 14px; color: var(--text2); line-height: 1.7; margin-top: 12px; display: none; }
+    .faq-item.open .faq-answer { display: block; }
+    .faq-item.open .faq-arrow { transform: rotate(180deg); }
+    .faq-arrow { transition: transform 0.2s; font-size: 12px; color: var(--text3); }
+    .contact-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 16px; padding: 32px; margin-top: 40px; text-align: center;
+    }
+    .contact-card h2 { font-size: 22px; font-weight: 700; margin-bottom: 10px; }
+    .contact-card p { color: var(--text2); margin-bottom: 20px; }
+    .contact-email {
+      display: inline-block;
+      background: var(--btn-bg); border: 1px solid var(--border2);
+      color: var(--btn-text); padding: 12px 24px; border-radius: 10px;
+      font-size: 15px; font-weight: 600;
+    }
+    .contact-email:hover { background: var(--surface2); }
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="/" class="nav-logo">
+        <img src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663112139213/yGtvtUrBsSCeCYrj.png" alt="iBecome" class="nav-logo-img" />
+        <span>iBecome</span>
+      </a>
+      <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="page-content">
+    <h1>Support</h1>
+    <p class="page-date">We're here to help. Response time: within 24 hours.</p>
+
+    <h2 id="faq">Frequently Asked Questions</h2>
+
+    <div class="faq-item" onclick="this.classList.toggle('open')">
+      <div class="faq-question">How do I cancel my Pro subscription? <span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">
+        <strong>On iPhone:</strong> Go to Settings → Your Name → Subscriptions → iBecome → Cancel Subscription.<br/><br/>
+        <strong>On Android:</strong> Open Google Play → Menu → Subscriptions → iBecome → Cancel.
+      </div>
+    </div>
+
+    <div class="faq-item" onclick="this.classList.toggle('open')">
+      <div class="faq-question">How do I restore my Pro purchase on a new device? <span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">
+        Open iBecome → tap the user icon (top right on Home screen) → tap "Upgrade to Pro" → on the paywall screen, tap "Restore Purchases". Your purchase will be restored automatically using your App Store or Google Play account.
+      </div>
+    </div>
+
+    <div class="faq-item" onclick="this.classList.toggle('open')">
+      <div class="faq-question">How do I add the widget to my lock screen? <span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">
+        1. Lock your iPhone and press & hold on the lock screen.<br/>
+        2. Tap "Customize" at the bottom.<br/>
+        3. Tap "Lock Screen" to edit it.<br/>
+        4. Tap the widget area below the clock.<br/>
+        5. Scroll through the list and find "iBecome".<br/>
+        6. Select the widget size and tap "Add Widget".<br/>
+        7. Tap "Done" to save.
+      </div>
+    </div>
+
+    <div class="faq-item" onclick="this.classList.toggle('open')">
+      <div class="faq-question">Why isn't my streak counting? <span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">
+        Your streak increases by 1 each day you open the app. Make sure you open the app at least once per day. If you miss a day, the streak resets to 0. Streaks are tracked locally on your device.
+      </div>
+    </div>
+
+    <div class="faq-item" onclick="this.classList.toggle('open')">
+      <div class="faq-question">How do I turn off notifications? <span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">
+        Go to the Profile tab → Daily Rhythm section → toggle off "Daily Reminders" and/or "Fire Phrases". You can also disable notifications from your iPhone Settings → Notifications → iBecome.
+      </div>
+    </div>
+
+    <div class="faq-item" onclick="this.classList.toggle('open')">
+      <div class="faq-question">Can I change the app icon? <span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">
+        Yes! App icon customization is a Pro feature. Go to Profile → Visuals → App Icon and choose between Dark, Light, or Grey. This feature works in the published App Store version (not in Expo Go preview).
+      </div>
+    </div>
+
+    <div class="faq-item" onclick="this.classList.toggle('open')">
+      <div class="faq-question">I found a bug. How do I report it? <span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">
+        Please email us at <a href="mailto:support@ibecome.net">support@ibecome.net</a> with a description of the bug, your device model, and iOS/Android version. We respond within 24 hours.
+      </div>
+    </div>
+
+    <div class="faq-item" onclick="this.classList.toggle('open')">
+      <div class="faq-question">Is my data backed up to the cloud? <span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">
+        Currently, all data (saved quotes, streaks, preferences) is stored locally on your device. If you delete the app or switch devices, your local data will not transfer. We are working on cloud sync for a future update.
+      </div>
+    </div>
+
+    <div class="faq-item" onclick="this.classList.toggle('open')">
+      <div class="faq-question">I want a refund. What should I do? <span class="faq-arrow">▼</span></div>
+      <div class="faq-answer">
+        Refunds are handled by Apple or Google, not by us directly.<br/><br/>
+        <strong>Apple:</strong> Visit <a href="https://reportaproblem.apple.com" target="_blank">reportaproblem.apple.com</a> and request a refund.<br/>
+        <strong>Google:</strong> Visit the Google Play Help Center and request a refund within 48 hours of purchase.
+      </div>
+    </div>
+
+    <div class="contact-card" id="contact">
+      <h2>Still need help?</h2>
+      <p>Our support team responds within 24 hours, Monday to Saturday.</p>
+      <a href="mailto:support@ibecome.net" class="contact-email">✉ support@ibecome.net</a>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="support.html">Support</a>
+      </div>
+      <div class="footer-copy">© 2025 iBecome. All rights reserved.</div>
+    </div>
+  </footer>
+</body>
+</html>
